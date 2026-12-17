@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+*.md
+.vscode
+.env.local
+.env.example
+db.sqlite3
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.DS_Store
+node_modules
