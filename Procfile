@@ -1,2 +1,2 @@
-web: gunicorn config.wsgi:application
-release: python config/manage.py migrate
+web: cd config && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT
+release: cd config && python manage.py migrate
