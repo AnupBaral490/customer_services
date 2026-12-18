@@ -2,12 +2,19 @@
   "version": 2,
   "builds": [
     {
-      "src": "config/manage.py",
-      "use": "@vercel/python"
+      "src": "api/index.py",
+      "use": "@vercel/python",
+      "config": {
+        "maxLambdaSize": "15mb",
+        "runtime": "python3.9"
+      }
     },
     {
       "src": "static/**",
-      "use": "@vercel/static"
+      "use": "@vercel/static",
+      "config": {
+        "maxAge": 31536000
+      }
     }
   ],
   "routes": [
@@ -22,8 +29,5 @@
       "src": "/(.*)",
       "dest": "/api/index.py"
     }
-  ],
-  "env": {
-    "DJANGO_SETTINGS_MODULE": "config.settings"
-  }
+  ]
 }
