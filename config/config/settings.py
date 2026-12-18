@@ -17,10 +17,10 @@ SECRET_KEY = os.environ.get('SECRET_KEY', 'django-insecure-8ez)m_vgo5slot6v&m^==
 
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
-# Allow Vercel URLs and localhost
-VERCEL_URL = os.environ.get('VERCEL_URL')
-if VERCEL_URL:
-    ALLOWED_HOSTS = [VERCEL_URL, 'localhost', '127.0.0.1', '*.vercel.app']
+# Allow Render URLs and localhost
+RENDER_URL = os.environ.get('RENDER_EXTERNAL_URL', '')
+if RENDER_URL:
+    ALLOWED_HOSTS = [RENDER_URL.replace('https://', '').replace('http://', ''), 'localhost', '127.0.0.1']
 else:
     ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
 
