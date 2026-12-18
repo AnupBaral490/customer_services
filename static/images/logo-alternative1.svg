@@ -1,0 +1,21 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Modern circular background -->
+  <circle cx="20" cy="20" r="19" fill="#183D39" stroke="#DCA85C" stroke-width="1"/>
+  
+  <!-- Broom icon -->
+  <g>
+    <!-- Handle -->
+    <rect x="17" y="8" width="2" height="18" rx="1" fill="#DCEFE8"/>
+    
+    <!-- Bristles - animated appearance -->
+    <path d="M15 24C14 25 13 26 12 27" stroke="#DCEFE8" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M17 26C16 27 15 28 14 29" stroke="#DCEFE8" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M19 26C19 27 19 28 19 29" stroke="#DCEFE8" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M21 26C22 27 23 28 24 29" stroke="#DCEFE8" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M23 24C24 25 25 26 26 27" stroke="#DCEFE8" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Sparkles -->
+    <circle cx="12" cy="10" r="1.5" fill="#DCA85C"/>
+    <circle cx="28" cy="12" r="1" fill="#DCA85C"/>
+  </g>
+</svg>

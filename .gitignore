@@ -43,5 +43,4 @@ staticfiles/
 .DS_Store
 
 # Project specific
-/static/
 /media/uploads/
